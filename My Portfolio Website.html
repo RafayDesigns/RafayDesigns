@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d19">
+<meta name="description" content="Abdur Rafay is a graphic designer specializing in graphic design, photo manipulation and product advertising. Explore selected creative projects and get in touch.">
+<title>Abdur Rafay | Graphic Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:root{--bg:#070d18;--panel:#0e1a2c;--panel2:#13243b;--text:#f5f8ff;--muted:#aab8cd;--blue:#287fff;--cyan:#55d5ff;--line:rgba(164,190,230,.17);--shadow:0 24px 80px rgba(0,0,0,.34)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+::selection{background:rgba(40,127,255,.38);color:#fff}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 15% 10%,rgba(22,135,255,.16),transparent 35%),radial-gradient(ellipse at 85% 35%,rgba(66,200,255,.09),transparent 32%)}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:50;background:rgba(7,13,24,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(164,190,230,.12)}
+.nav{height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:-.4px}
+.brand img{width:62px;height:48px;object-fit:contain}
+.brand span{font-size:17px;letter-spacing:.08em}.brand b{color:var(--cyan)}
+.navlinks{display:flex;align-items:center;gap:28px;color:var(--muted);font-size:14px}
+.navlinks a{position:relative;transition:color .2s}
+.navlinks a:hover{color:var(--cyan)}
+.navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:-8px;height:2px;background:var(--cyan);transition:right .2s}
+.navlinks a:hover:after,.navlinks a:focus-visible:after{right:0}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:12px;background:linear-gradient(110deg,var(--blue),#1767d9);color:white;font-weight:700;border:1px solid rgba(255,255,255,.12);box-shadow:0 8px 26px rgba(22,135,255,.2);transition:.2s;cursor:pointer;min-height:46px}
+.nav-cta:hover,.btn:hover{transform:translateY(-3px);filter:brightness(1.12)}
+.menu-btn{display:none;background:none;color:white;border:0;font-size:27px}
+
+/* HERO SECTION & CIRCLE MOVED DOWNWARDS */
+.hero{min-height:660px;display:grid;grid-template-columns:1.2fr 0.8fr;align-items:center;gap:40px;padding:78px 0 90px;position:relative}
+.hero-content{position:relative;z-index:1}
+.hero-circle{position:absolute;left:-75px;top:60px;width:270px;height:270px;border:1.5px solid rgba(85,213,255,.22);background:radial-gradient(circle,rgba(40,127,255,.14) 0%,transparent 70%);border-radius:50%;pointer-events:none;z-index:-1}
+
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#8fdcff;background:rgba(22,135,255,.1);border:1px solid rgba(66,200,255,.2);padding:8px 13px;border-radius:99px;font-size:13px;font-weight:700}
+.dot{width:7px;height:7px;background:#45e0a2;border-radius:50%;box-shadow:0 0 12px #45e0a2}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.12;letter-spacing:-1.2px}
+h1{font-size:clamp(42px,6vw,72px);margin:23px 0 18px;letter-spacing:-2.5px}
+.gradient{background:linear-gradient(100deg,#fff 10%,#8bdcff 55%,#2687ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:600px;color:var(--muted);font-size:17px;line-height:1.8}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn.secondary{background:rgba(255,255,255,.04);box-shadow:none;border:1px solid var(--line);color:var(--text)}
+.btn.secondary:hover{background:rgba(255,255,255,.09)}
+.hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.tag{padding:7px 11px;border:1px solid var(--line);border-radius:8px;color:#c2cde0;font-size:12px;background:rgba(255,255,255,.025)}
+
+/* HERO PHOTO */
+.hero-photo{position:relative;display:flex;justify-content:center;align-items:center;width:100%}
+.hero-photo img{position:relative;z-index:1;width:100%;max-width:260px;height:auto;object-fit:contain;border-radius:24px;filter:drop-shadow(0 15px 30px rgba(0,0,0,.45));transition:transform .3s ease}
+.hero-photo img:hover{transform:translateY(-4px)}
+
+.section{padding:82px 0;scroll-margin-top:88px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:34px}
+.kicker{color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase}
+h2{font-size:clamp(30px,4vw,45px);margin-top:9px}
+.section-head p{color:var(--muted);max-width:420px}
+.expertise{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill-card,.about-card,.contact-card{position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(20,34,56,.92),rgba(12,21,36,.94));border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 12px 38px rgba(0,0,0,.12);transition:transform .25s,border-color .25s,box-shadow .25s}
+.skill-card:before,.about-card:before,.contact-card:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,var(--blue),var(--cyan),transparent);opacity:.65}
+.skill-card:hover,.about-card:hover,.contact-card:hover{transform:translateY(-5px);border-color:rgba(85,213,255,.35);box-shadow:0 20px 55px rgba(0,0,0,.2)}
+.skill-card i{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:15px;background:rgba(40,127,255,.12);border:1px solid rgba(85,213,255,.15);font-size:27px;color:var(--cyan)}
+.skill-card h3{font-size:19px;margin:14px 0 8px;letter-spacing:-.3px}.skill-card p{font-size:14px;color:var(--muted)}
+.gallery-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.search{flex:1;min-width:210px;position:relative}.search i{position:absolute;left:14px;top:12px;color:var(--muted)}
+.search input{width:100%;min-height:44px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:11px 14px 11px 40px;color:white;outline:none}.search input:focus{border-color:var(--blue)}
+.search input::placeholder,.contact-form input::placeholder,.contact-form textarea::placeholder{color:#8191a9}
+.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:rgba(255,255,255,.035);color:var(--muted);padding:9px 14px;border-radius:9px;cursor:pointer;font-size:13px;transition:background .2s,border-color .2s,color .2s}.filter.active,.filter:hover{background:rgba(22,135,255,.17);color:#fff;border-color:rgba(66,200,255,.4)}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
+.project{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--panel);cursor:pointer;transition:.25s}
+.project:hover{transform:translateY(-6px);border-color:rgba(66,200,255,.4);box-shadow:var(--shadow)}
+.project-img{height:245px;background:#17243a;overflow:hidden}.project-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .35s}.project:hover .project-img img{transform:scale(1.055);filter:saturate(1.12)}
+.project-info{padding:17px 18px 19px;min-height:126px}.project-info small{color:var(--cyan);font-size:11px;text-transform:uppercase;letter-spacing:1.3px;font-weight:700}.project-info h3{font-size:18px;margin:6px 0;letter-spacing:-.3px;line-height:1.3}.project-info p{font-size:13px;color:var(--muted)}
+.no-results{display:none;color:var(--muted);padding:30px;text-align:center;border:1px dashed var(--line);border-radius:14px}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.about-card h3{font-size:23px;margin-bottom:12px}.about-card p{color:var(--muted)}.about-card.large{grid-row:span 2}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}.stat{padding:15px;border-radius:12px;background:rgba(255,255,255,.035);border:1px solid var(--line)}.stat strong{font:700 28px "Space Grotesk";color:var(--cyan);display:block}.stat span{font-size:12px;color:var(--muted)}
+.tools{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}.tools span{font-size:12px;color:#d7e5f7;padding:7px 10px;border-radius:8px;background:rgba(22,135,255,.1);border:1px solid rgba(22,135,255,.2)}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:20px}.contact-card h3{font-size:23px;margin-bottom:12px}.contact-card p{color:var(--muted)}.contact-line{display:flex;align-items:center;gap:13px;margin-top:20px;padding:13px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.025);transition:border-color .2s,transform .2s}.contact-line:hover{border-color:rgba(85,213,255,.35);transform:translateX(3px)}.contact-line i{font-size:21px;color:var(--cyan)}.contact-line small{display:block;color:var(--muted);font-size:11px}.contact-line a{overflow-wrap:anywhere;font-weight:600}
+.contact-form{display:grid;gap:12px}.contact-form input,.contact-form textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:#0b1424;color:white;outline:none;transition:border-color .2s,background .2s}.contact-form textarea{min-height:130px;resize:vertical}.contact-form input:focus,.contact-form textarea:focus{border-color:var(--blue);background:#0d1a2d;box-shadow:0 0 0 3px rgba(40,127,255,.12)}
+.form-note{font-size:12px;color:var(--muted)}
+footer{padding:27px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px;background:rgba(4,9,17,.3)}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;align-items:center}.footer-brand{display:flex;align-items:center;gap:10px}.footer-brand img{width:44px;height:32px;object-fit:contain}
+#toTop{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:#142642;color:white;font-size:20px;display:none;z-index:40;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .2s,background .2s}#toTop:hover{transform:translateY(-4px);background:#1b3b62}
+.modal{position:fixed;inset:0;z-index:120;background:rgba(2,6,14,.86);backdrop-filter:blur(10px);display:none;place-items:center;padding:20px}.modal.open{display:grid}.modal-box{width:min(760px,100%);max-height:90vh;overflow:auto;background:#101b2e;border:1px solid var(--line);border-radius:18px;padding:18px;position:relative;box-shadow:0 30px 100px rgba(0,0,0,.5)}.modal-box img{width:100%;max-height:55vh;object-fit:contain;border-radius:10px;background:#09111e}.modal-box h3{font-size:25px;margin:15px 0 7px}.modal-box p{color:var(--muted)}.close{position:absolute;right:27px;top:27px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#08111f;color:white;font-size:22px;cursor:pointer}.close:hover{background:#183253}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}.reveal.visible{opacity:1;transform:none}
+
+.profession-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 24px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(25px, 3.5vw, 39px);
+    font-weight: 700;
+    letter-spacing: -1.2px;
+    line-height: 1.25;
+}
+
+@media(min-width: 851px) {
+    .profession-heading {
+        justify-content: flex-start;
+    }
+}
+
+.profession-heading .amp {
+    color: #55d5ff;
+}
+
+.profession-heading .web-role {
+    background: linear-gradient(100deg, #55d5ff, #287fff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.profession-tagline {
+    color: #aab8cd;
+    font-size: 15px;
+    margin-top: 12px;
+    letter-spacing: .4px;
+}
+
+@media(max-width:850px){
+  .hero{min-height:auto;grid-template-columns:1fr;padding:78px 0 70px;text-align:center}
+  .hero-circle{left:50%;transform:translateX(-50%);top:45px}
+  .hero-actions{justify-content:center}
+  .hero-tags{justify-content:center}
+  .hero-photo img{max-width:200px;margin:20px auto 0}
+  .project-grid{grid-template-columns:repeat(2,1fr)}
+  .project-img{height:220px}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .about-card.large{grid-row:auto}
+}
+
+@media(max-width:620px){
+  .wrap{width:min(100% - 28px,1160px)}
+  .nav{height:70px}.menu-btn{display:block}.nav-cta{display:none}
+  .navlinks{display:none;position:absolute;top:70px;left:0;right:0;padding:18px 22px 22px;background:#0b1424;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:17px}.navlinks.open{display:flex}
+  .hero{padding:60px 0 52px;gap:20px}
+  .hero p{font-size:15px}
+  h1{font-size:43px;letter-spacing:-1.7px}
+  .profession-heading{font-size:27px;gap:7px}
+  .section{padding:68px 0}.section-head{display:block;margin-bottom:25px}.section-head p{margin-top:12px}
+  .expertise{grid-template-columns:1fr}.project-grid{grid-template-columns:1fr}.project-img{height:245px}.gallery-tools{align-items:stretch}.filters{width:100%}.filter{flex:1}
+}
+
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+ .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><img src="New logo.jpg" alt="Abdur Rafay logo"><span>ABDUR <b>RAFAY</b></span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks"><i class="ri-menu-3-line"></i></button>
+    <nav class="navlinks" id="navLinks">
+      <a href="#home">Home</a><a href="#expertise">Expertise</a><a href="#work">My Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Let's Talk <i class="ri-arrow-right-up-line"></i></a>
+  </div>
+</header>
+
+<main>
+<section class="wrap hero" id="home">
+  <div class="hero-content reveal">
+    <!-- Circle Backdrop Behind "Hi! I am Abdur Rafay" -->
+    <div class="hero-circle" aria-hidden="true"></div>
+    <span class="eyebrow"><span class="dot"></span> Creative portfolio</span>
+    <h1>Hi! I am<br><span class="gradient">Abdur Rafay</span></h1>
+
+    <div class="profession-heading">
+        <span>Graphic Designer</span>
+        <span class="amp">&</span>
+        <span class="web-role">Web Developer</span>
+    </div>
+
+    <p class="profession-tagline">
+        Designing visuals. Developing experiences.
+    </p>
+    <div class="hero-actions"><a class="btn" href="#work">Explore My Work <i class="ri-arrow-right-line"></i></a><a class="btn secondary" href="#contact">Contact Me <i class="ri-mail-line"></i></a></div>
+    <div class="hero-tags"><span class="tag">Graphic Design</span><span class="tag">Photo Manipulation</span><span class="tag">Product Advertising</span></div>
+  </div>
+
+  <!-- Photo Beside Heading Updated with Gradient Photo -->
+  <div class="hero-photo reveal">
+    <img src="My photo gradient.jpg" alt="Abdur Rafay illustration">
+  </div>
+</section>
+
+<section class="section" id="expertise" aria-labelledby="expertise-title">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="kicker">What I do</div><h2 id="expertise-title">Creative expertise</h2></div><p>Visual ideas turned into designs that communicate clearly and leave a memorable impression.</p></div>
+    <div class="expertise">
+      <article class="skill-card reveal"><i class="ri-pen-nib-line"></i><h3>Graphic Design</h3><p>Creative visual designs, layouts and branding with attention to detail.</p></article>
+      <article class="skill-card reveal"><i class="ri-image-edit-line"></i><h3>Photo Manipulation</h3><p>Combining images, lighting and effects to create engaging visual compositions.</p></article>
+      <article class="skill-card reveal"><i class="ri-shopping-bag-3-line"></i><h3>Product Advertising</h3><p>Product-focused visuals designed to present features and capture attention.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="kicker">Selected creations</div><h2 id="work-title">My creative work</h2></div><p>A collection of design and photo-manipulation projects. Select any project to view it larger.</p></div>
+    <div class="gallery-tools reveal">
+      <label class="search"><i class="ri-search-line"></i><input id="searchInput" type="search" placeholder="Search projects..." aria-label="Search projects"></label>
+      <div class="filters" id="filters"><button class="filter active" data-filter="all">All Projects</button><button class="filter" data-filter="manipulation">Manipulation</button><button class="filter" data-filter="design">Graphic Design</button><button class="filter" data-filter="advertising">Advertising</button></div>
+    </div>
+    <div class="project-grid" id="projectGrid"></div>
+    <div class="no-results" id="noResults">No projects match your search.</div>
+  </div>
+</section>
+
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="kicker">A little about me</div><h2 id="about-title">Design with purpose</h2></div></div>
+    <div class="about-grid">
+      <article class="about-card large reveal"><h3>Hi, I'm Abdur Rafay.</h3><p>I'm a creative designer interested in graphic design, photo manipulation and product advertising. I enjoy experimenting with visual styles, building strong compositions and turning ideas into polished designs.</p><div class="stats"><div class="stat"><strong>100+</strong><span>Portfolio projects</span></div><div class="stat"><strong>5+</strong><span>Creative specialties</span></div></div></article>
+      <article class="about-card reveal"><h3>My approach</h3><p>Every project starts with an idea. I focus on clarity, balance, strong visuals and the small details that make a design feel complete.</p></article>
+      <article class="about-card reveal"><h3>Creative toolkit</h3><p>Tools and skills I use across my design work.</p><div class="tools"><span>Graphic Design</span><span>Photo Editing</span><span>Composition</span><span>Typography</span><span>Product Visuals</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="kicker">Get in touch</div><h2 id="contact-title">Let's create something</h2></div><p>Have a project or idea in mind? Contact me using the details below.</p></div>
+    <div class="contact-grid">
+      <div class="contact-card reveal"><h3>Contact information</h3><p>Feel free to reach out for design work and collaborations.</p>
+        <div class="contact-line"><i class="ri-phone-line"></i><div><small>Phone</small><a href="tel:03160718810">03160718810</a></div></div>
+        <div class="contact-line"><i class="ri-mail-line"></i><div><small>Email</small><a href="mailto:mr.unknown56428@gmail.com">mr.unknown56428@gmail.com</a></div></div>
+        <div class="contact-line"><i class="ri-map-pin-line"></i><div><small>Location</small><span>Faisalabad, Pakistan</span></div></div>
+      </div>
+      <div class="contact-card reveal"><h3>Send a message</h3>
+        <form class="contact-form" id="contactForm"><label class="sr-only" for="senderName">Your name</label><input id="senderName" name="name" type="text" autocomplete="name" placeholder="Your name" required><label class="sr-only" for="senderEmail">Your email address</label><input id="senderEmail" name="email" type="email" autocomplete="email" placeholder="Your email address" required><label class="sr-only" for="senderMessage">Your message</label><textarea id="senderMessage" name="message" placeholder="Tell me about your project..." required></textarea><button class="btn" type="submit">Create Email <i class="ri-send-plane-line"></i></button><p class="form-note">This opens your email app with your message prepared. It does not send automatically.</p></form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap footer-inner"><div class="footer-brand"><img src="New logo.jpg" alt=""><span>© <span id="year"></span> Abdur Rafay. All rights reserved.</span></div><a href="#home">Back to top ↑</a></div></footer>
+<button id="toTop" aria-label="Back to top"><i class="ri-arrow-up-line"></i></button>
+<div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-label="Project preview"><div class="modal-box"><button class="close" id="modalClose" aria-label="Close preview">×</button><img id="modalImage" src="" alt=""><h3 id="modalTitle"></h3><p id="modalDescription"></p></div></div>
+
+<script>
+const projects = [
+ {title:"The Road Ahead",category:"manipulation",type:"Photo Manipulation",image:"Stick to the Road.jpg",description:"A creative photo-manipulation composition built around a bold visual concept."},
+ {title:"The Samurai — Digital Artwork",category:"manipulation",type:"Photo Manipulation",image:"Samurai_Manipulation.jpg",description:"A dramatic visual composition featuring a samurai-inspired theme."},
+ {title:"Surreal Composition",category:"manipulation",type:"Photo Manipulation",image:"Screenshot 2026-03-14 070015.png",description:"A creative image-editing project focused on atmosphere and composition."},
+ {title:"Lunar Dreams",category:"manipulation",type:"Photo Manipulation",image:"moon updated version.jpg",description:"An atmospheric moon-themed photo-manipulation project."},
+ {title:"Juicy — Product Campaign",category:"advertising",type:"Product Advertising",image:"juicy.jpg",description:"A vibrant product-focused visual concept."},
+ {title:"The Forgotten Kingdom",category:"manipulation",type:"Photo Manipulation",image:"lost castle.png",description:"A fantasy-inspired scene created through image composition."},
+ {title:"Freshness in Every Drop",category:"advertising",type:"Product Advertising",image:"juicey.jpg",description:"A product advertising design with a fresh visual direction."},
+ {title:"Creative Visual Study",category:"design",type:"Graphic Design",image:"Screenshot 2026-03-07 050557.png",description:"A graphic design project from the creative portfolio."},
+ {title:"Leadership Campaign Poster",category:"design",type:"Graphic Design",image:"Deputy Head Boy Aayan Ashfaq (1).jpg",description:"A formal school leadership poster design."},
+ {title:"Graphic Design Showcase",category:"design",type:"Graphic Design",image:"GRAPHIC DESIGNING.jpg",description:"A graphic-design showcase piece."},
+ {title:"Photo Manipulation Showcase",category:"manipulation",type:"Photo Manipulation",image:"PHOTO MANIPULATION.jpg",description:"A showcase of photo-manipulation work and visual editing."},
+ {title:"Personal Brand Identity",category:"design",type:"Brand Identity",image:"New logo.jpg",description:"The personal calligraphic logo and visual identity."}
+];
+const grid=document.getElementById("projectGrid"), search=document.getElementById("searchInput");
+let activeFilter="all";
+function renderProjects(){
+ const term=search.value.trim().toLowerCase();
+ const shown=projects.filter(p=>(activeFilter==="all"||p.category===activeFilter)&&(`${p.title} ${p.type} ${p.description}`).toLowerCase().includes(term));
+ grid.innerHTML=shown.map(p=>`<article class="project" tabindex="0" role="button" aria-label="View ${p.title}" data-title="${p.title.replaceAll('"','&quot;')}"><div class="project-img"><img loading="lazy" src="${p.image}" alt="${p.title}" onerror="this.style.opacity='.15';this.alt='Image not found: ${p.image}'"></div><div class="project-info"><small>${p.type}</small><h3>${p.title}</h3><p>${p.description}</p></div></article>`).join("");
+ document.getElementById("noResults").style.display=shown.length?"none":"block";
+ grid.querySelectorAll(".project").forEach((card,i)=>{
+  const open=()=>showProject(shown[i]);
+  card.addEventListener("click",open);
+  card.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open();}});
+ });
+}
+function showProject(p){document.getElementById("modalImage").src=p.image;document.getElementById("modalImage").alt=p.title;document.getElementById("modalTitle").textContent=p.title;document.getElementById("modalDescription").textContent=p.description;document.getElementById("projectModal").classList.add("open");document.body.style.overflow="hidden";document.getElementById("modalClose").focus();}
+function closeModal(){document.getElementById("projectModal").classList.remove("open");document.body.style.overflow="";}
+document.getElementById("modalClose").addEventListener("click",closeModal);
+document.getElementById("projectModal").addEventListener("click",e=>{if(e.target.id==="projectModal")closeModal();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeModal();navLinks.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");}});
+document.querySelectorAll(".filter").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));btn.classList.add("active");activeFilter=btn.dataset.filter;renderProjects();}));
+search.addEventListener("input",renderProjects);
+const menuBtn=document.getElementById("menuBtn"), navLinks=document.getElementById("navLinks");
+menuBtn.addEventListener("click",()=>{
+ const isOpen=navLinks.classList.toggle("open");
+ menuBtn.setAttribute("aria-expanded",String(isOpen));
+ menuBtn.setAttribute("aria-label",isOpen?"Close navigation":"Open navigation");
+ menuBtn.innerHTML=isOpen?'<i class="ri-close-line"></i>':'<i class="ri-menu-3-line"></i>';
+});
+document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>{
+ navLinks.classList.remove("open");
+ menuBtn.setAttribute("aria-expanded","false");
+ menuBtn.setAttribute("aria-label","Open navigation");
+ menuBtn.innerHTML='<i class="ri-menu-3-line"></i>';
+}));
+document.getElementById("contactForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const name=document.getElementById("senderName").value.trim(), email=document.getElementById("senderEmail").value.trim(), message=document.getElementById("senderMessage").value.trim();
+ const subject=encodeURIComponent("Portfolio enquiry from "+name);
+ const body=encodeURIComponent("Name: "+name+"\nEmail: "+email+"\n\n"+message);
+ window.location.href="mailto:mr.unknown56428@gmail.com?subject="+subject+"&body="+body;
+});
+const topBtn=document.getElementById("toTop");
+window.addEventListener("scroll",()=>{topBtn.style.display=window.scrollY>450?"block":"none";});
+topBtn.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+document.getElementById("year").textContent=new Date().getFullYear();
+if("IntersectionObserver" in window){
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}}),{threshold:.12});
+ document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+}else{document.querySelectorAll(".reveal").forEach(el=>el.classList.add("visible"));}
+renderProjects();
+</script>
+</body>
+</html>
